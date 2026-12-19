@@ -1,0 +1,14 @@
+0-start.md
+  h_b4c1906beae5ee 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0bab1798ea2aa61ed22379240e92bc65df7dfc29",
+  "prompts": {},
+  "humans": {
+    "h_b4c1906beae5ee": {
+      "author": "thinhle <letienthinh0109@gmail.com>"
+    }
+  }
+}
