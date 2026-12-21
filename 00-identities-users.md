@@ -19,6 +19,7 @@
 - Trial for P1
   - can assign Entra role (different w RBAC role) -> Global Administrator
   - per user MFA
+- Entra Role (like Global Admin, etc.,) won't provide permission to resources by default, need to 'Enable' that on the Group first, or manually grant by the Tenant owner.
 
 ### Note
 - Distinguish Free, ID Governance, P1, P2, Entra Suite
@@ -34,3 +35,4 @@
 - What is 'App Registration', seen this usually
 - What resource can't move between sub/rg
 - Admin unit vs Groups
+- Service Principal vs Managed Identity
