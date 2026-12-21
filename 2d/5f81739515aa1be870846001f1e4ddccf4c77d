@@ -1,0 +1,16 @@
+00-identities-users.md
+  h_dd2b6de1f1dc92 22,37-38
+10-hub-and-spokes.md
+  h_dd2b6de1f1dc92 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2d5f81739515aa1be870846001f1e4ddccf4c77d",
+  "prompts": {},
+  "humans": {
+    "h_dd2b6de1f1dc92": {
+      "author": "Thinh Le <letienthinh0109@gmail.com>"
+    }
+  }
+}
